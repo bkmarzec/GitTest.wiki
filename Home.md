@@ -2,4 +2,4 @@ Welcome to the GitTest wiki!
 
 Url-Handler
 hook_menu defines following URLs:
-[Startpage]
+[[my internal link|startpage]
